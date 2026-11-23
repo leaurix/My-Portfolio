@@ -4,14 +4,14 @@
     db: {
       ref: "U1", tab: "Databases", title: "Databases & data",
       desc: "Designing and maintaining client databases and keeping data accurate through validation. It sits at the centre of the board because most of my work connects to it.",
-      skills: ["Database administration", "Relational databases", "SQL", "Data validation"],
-      used: [["Freelance IT Specialist", "#exp-freelance"], ["Sorosoro Ibaba Development Cooperative", "#exp-sorosoro"], ["ProTomo", "#projects"]]
+      skills: ["Database administration", "Relational databases", "SQL", "MySQL", "Data validation"],
+      used: [["Freelance IT Specialist", "#exp-freelance"], ["Sorosoro Ibaba Development Cooperative", "#exp-sorosoro"], ["SmartCart", "#projects"], ["ProTomo", "#projects"]]
     },
     web: {
       ref: "J1", tab: "Websites", title: "Website design",
       desc: "Designing, deploying and maintaining responsive websites for clients: the connector between a business and the people looking for it.",
-      skills: ["Responsive website design", "HTML", "CSS", "Git", "GitHub"],
-      used: [["Freelance IT Specialist", "#exp-freelance"]]
+      skills: ["Responsive website design", "HTML", "CSS", "REST APIs", "Git", "GitHub"],
+      used: [["Freelance IT Specialist", "#exp-freelance"], ["SmartCart", "#projects"], ["Campus Parking Plate Recognition", "#projects"]]
     },
     hw: {
       ref: "R1", tab: "Hardware", title: "Hardware diagnostics & repair",
@@ -187,7 +187,7 @@
   run();
 
   /* ---------- Project filter ---------- */
-  var FILTERS = ["All", "QA", "PowerShell", "Python", "App", "Game", "Systems"];
+  var FILTERS = ["All", "QA", "Web", "AI", "PowerShell", "Python", "App", "Game", "Systems"];
   var fBox = document.getElementById("projFilter");
   var items = document.querySelectorAll("#projList > li");
   FILTERS.forEach(function (f, n) {

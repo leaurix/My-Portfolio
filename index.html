@@ -35,7 +35,7 @@
       <a href="#skills">Skills</a>
       <a href="#experience">Experience</a>
       <a href="#projects">Projects</a>
-      <a href="#education">Education</a>
+      <a href="#education">Credentials</a>
       <a href="#contact">Contact</a>
       <a class="nav-resume" href="resume.pdf" download="Louis_Yvan_Alcayde_Resume.pdf">Resume (PDF)</a>
       <button class="theme-btn" id="themeBtn" type="button">Dark mode</button>
@@ -233,7 +233,7 @@
     <div class="wrap block-head">
       <div>
         <h2 class="title">Projects</h2>
-        <p class="intro">My thesis, an open-source Windows tool I build and test myself, and team projects where I worked as developer, artist and tester.</p>
+        <p class="intro">My thesis, an open-source Windows tool I build and test myself, and team projects where I work as developer, artist and tester.</p>
       </div>
       <div>
         <article class="thesis" id="proj-thesis">
@@ -276,6 +276,18 @@
             <p class="stack"><b>Stack:</b> PowerShell, Pester, PSScriptAnalyzer, GitHub Actions</p>
             <p class="proj-meta"><span class="badge">MIT licence</span><a href="https://github.com/leaurix/WinPkgScan" target="_blank" rel="noopener">View on GitHub</a><a href="https://github.com/leaurix/WinPkgScan/releases/latest" target="_blank" rel="noopener">Download latest release</a></p>
           </li>
+          <li data-tags="Web">
+            <h3>SmartCart</h3>
+            <p>E-commerce platform with dynamic discount rules, a priority order queue and strict inventory reservation so stock is never oversold.</p>
+            <p class="stack"><b>Stack:</b> React, Node.js/Express, MySQL (InnoDB, Docker), BullMQ/Redis, Firebase Auth</p>
+            <p class="proj-meta"><span class="badge">Team project</span><span class="badge">In development</span><span class="badge">Private repo</span></p>
+          </li>
+          <li data-tags="AI">
+            <h3>Campus Parking Plate Recognition</h3>
+            <p>Reads licence plates from the campus's existing Hikvision CCTV cameras for parking lot monitoring. My part is the API.</p>
+            <p class="stack"><b>Stack:</b> YOLOv8n on GPU, RTSP video from Hikvision IP cameras, REST API</p>
+            <p class="proj-meta"><span class="badge">Team project</span><span class="badge">In development</span></p>
+          </li>
           <li data-tags="Python Game Firebase">
             <h3>Dumpster Dash</h3>
             <p>2D waste-sorting game with a real-time leaderboard.</p>
@@ -315,10 +327,25 @@
   <!-- ===== Education ===== -->
   <section class="block" id="education">
     <div class="wrap block-head">
-      <div><h2 class="title">Education</h2></div>
-      <ul class="edu">
-        <li id="edu-bsu"><h3>Bachelor of Science in Computer Science</h3><p>Batangas State University, Alangilan. Graduated 2026.</p></li>
-      </ul>
+      <div><h2 class="title">Education &amp; credentials</h2></div>
+      <div>
+        <ul class="edu">
+          <li id="edu-bsu"><h3>Bachelor of Science in Computer Science</h3><p>Batangas State University, Alangilan. 2020 to 2026.</p></li>
+        </ul>
+        <h3 class="sub">Certifications</h3>
+        <ul class="certs" id="certs">
+          <li><b>ADB Cybersecurity</b><span>Asian Development Bank</span><time>Sep 2026</time></li>
+          <li><b>Machine Learning Foundations</b><span>AWS Academy</span><time>Dec 2025</time></li>
+          <li><b>EF SET English Certificate: C2 Proficient (75/100)</b><span>EF Education First</span><time>Jun 2025</time></li>
+          <li><b>CCNA: Introduction to Networks</b><span>Cisco Networking Academy</span><time>Feb 2023</time></li>
+        </ul>
+        <h3 class="sub">Licences &amp; awards</h3>
+        <ul class="certs">
+          <li><b>Eagle Scout</b><span>Boy Scouts of the Philippines</span></li>
+          <li><b>Red Cross Instructor</b><span>Philippine Red Cross</span></li>
+          <li><b>Telecommunications licence</b><span>National Telecommunications Commission (NTC)</span></li>
+        </ul>
+      </div>
     </div>
   </section>
 

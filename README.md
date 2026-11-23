@@ -16,7 +16,7 @@ Open `index.html` in any browser.
 ## Editing
 
 - **Skills board:** edit the `PARTS` object at the top of `script.js` (title, description, skill chips, "Used in" links).
-- **Experience / Projects / Education:** plain HTML in those sections of `index.html`. Give each project a `data-tags` value to match the filter buttons (`FILTERS` in `script.js`).
+- **Experience / Projects / Credentials:** plain HTML in those sections of `index.html`. Give each project a `data-tags` value to match the filter buttons (`FILTERS` in `script.js`).
 - **Colours and fonts:** CSS variables in `:root` at the top of `styles.css`. Dark mode values sit just below.
 
 ## Setup after hosting
